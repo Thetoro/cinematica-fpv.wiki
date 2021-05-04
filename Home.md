@@ -1,2 +1,2 @@
 # Cinemática en Godot
-Este pequeño juego realizado en godot utilizando solo cinemática es muy simple de realizar. Solo necesitamos las siguientes variables:
+Este pequeño juego realizado en godot utilizando solo cinemática es muy simple de realizar. Solo necesitamos las siguientes ![Variables](https://github.com/Thetoro/cinematica-fpv/blob/main/imagenes_wiki/variables.png)
